@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Informasi menu dan promosi Nasi Uduk Jati Kebagusan.">
+  <title>Nasi Uduk Jati | Nikmat, Hangat, Mengenyangkan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page-loader" id="pageLoader">
+    <div class="loader-mark">NJ</div>
+    <p>Menyiapkan hidangan...</p>
+  </div>
+
+  <header class="site-header">
+    <a class="brand" href="#beranda" aria-label="Nasi Uduk Jati - Beranda">
+      <span class="brand-icon">NJ</span>
+      <span>Nasi Uduk <b>Jati</b></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Buka navigasi" aria-expanded="false">☰</button>
+    <nav class="nav-links" id="navLinks">
+      <a href="#beranda" class="nav-link active">Beranda</a>
+      <a href="#tentang" class="nav-link">Tentang</a>
+      <a href="#menu" class="nav-link">Menu</a>
+      <a href="#galeri" class="nav-link">Galeri</a>
+      <a href="#lokasi" class="nav-link">Lokasi</a>
+      <a href="#kontak" class="nav-link">Kontak</a>
+    </nav>
+    <a class="header-order click-sound" href="https://gofood.link/a/xRQPGZA" target="_blank" rel="noopener">Pesan online ↗</a>
+  </header>
+
+  <main>
+    <section class="hero" id="beranda">
+      <div class="hero-pattern"></div>
+      <div class="hero-copy reveal">
+        <span class="eyebrow">Rasa rumahan, selalu dirindukan</span>
+        <h1>Nikmatnya Nasi Uduk <em>Jati</em></h1>
+        <p>Nasi uduk, nasi kuning, lontong sayur, dan aneka lauk untuk menemani waktu makanmu.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary click-sound" href="#menu">Lihat pilihan menu <span>↓</span></a>
+          <a class="btn btn-outline click-sound" href="#lokasi">Temukan lokasi</a>
+        </div>
+        <div class="hero-note"><span class="note-dot"></span> Nasi Uduk Jati Kebagusan</div>
+      </div>
+      <div class="hero-visual reveal">
+        <div class="hero-image-frame">
+          <img src="assets/banner-nasi-uduk-jati.webp" alt="Banner Nasi Uduk Jati dengan pilihan makanan">
+        </div>
+        <div class="floating-sticker">Enak<br><b>dan</b><br>mengenyangkan!</div>
+        <div class="hero-circle"></div>
+      </div>
+      <a class="scroll-cue" href="#tentang" aria-label="Gulir ke bagian tentang">SCROLL <span>↓</span></a>
+    </section>
+
+    <section class="intro section-pad" id="tentang">
+      <div class="section-kicker reveal">Kenalan dengan kami</div>
+      <div class="intro-grid">
+        <div class="intro-title reveal">
+          <h2>Hidangan sederhana,<br><em>rasa istimewa.</em></h2>
+        </div>
+        <div class="intro-text reveal">
+          <p>Nasi Uduk Jati menyediakan pilihan hidangan seperti nasi uduk, nasi kuning, lontong sayur, aneka gorengan, dan lauk pelengkap. Pilih menu favoritmu dan nikmati hidangan yang menggugah selera.</p>
+          <a class="text-link click-sound" href="#menu">Jelajahi menu <span>↗</span></a>
+        </div>
+      </div>
+      <div class="feature-strip reveal">
+        <div><span>01</span><b>Nasi Uduk</b><small>Menu pilihan</small></div>
+        <div><span>02</span><b>Nasi Kuning</b><small>Menu pilihan</small></div>
+        <div><span>03</span><b>Lontong Sayur</b><small>Menu pilihan</small></div>
+        <div><span>04</span><b>Aneka Lauk</b><small>Pelengkap makan</small></div>
+      </div>
+    </section>
+
+    <section class="menu-section section-pad" id="menu">
+      <div class="section-heading reveal">
+        <div>
+          <div class="section-kicker">Pilih yang kamu suka</div>
+          <h2>Menu <em>favorit</em></h2>
+        </div>
+        <p>Harga mengikuti daftar menu yang diberikan. Klik kartu menu untuk memilihnya.</p>
+      </div>
+      <div class="menu-tabs reveal" role="group" aria-label="Filter kategori menu">
+        <button class="tab-button active click-sound" data-filter="semua">Semua</button>
+        <button class="tab-button click-sound" data-filter="paket">Menu paket</button>
+        <button class="tab-button click-sound" data-filter="tambahan">Menu tambahan</button>
+      </div>
+      <div class="menu-grid">
+        <article class="menu-card reveal" data-category="paket">
+          <div class="menu-card-top"><span class="menu-number">01</span><span class="menu-tag">Paket nasi uduk</span></div>
+          <h3>Paket 1</h3><p>Nasi uduk, bihun/mie, orek tempe basah/kering, sambal, kerupuk.</p><div class="menu-price">Rp11.000</div>
+          <button class="select-menu click-sound" data-item="Paket 1 - Nasi Uduk">Pilih menu <span>↗</span></button>
+        </article>
+        <article class="menu-card featured reveal" data-category="paket">
+          <div class="menu-card-top"><span class="menu-number">02</span><span class="menu-tag">Paket nasi uduk</span></div>
+          <h3>Paket 1 + Telur</h3><p>Paket nasi uduk dengan tambahan telur.</p><div class="menu-price">Rp15.000</div>
+          <button class="select-menu click-sound" data-item="Paket 1 + Telur">Pilih menu <span>↗</span></button>
+        </article>
+        <article class="menu-card reveal" data-category="paket">
+          <div class="menu-card-top"><span class="menu-number">03</span><span class="menu-tag">Paket nasi uduk</span></div>
+          <h3>Paket 1 + Semur Tahu</h3><p>Paket nasi uduk dengan tambahan semur tahu.</p><div class="menu-price">Rp13.000</div>
+          <button class="select-menu click-sound" data-item="Paket 1 + Semur Tahu">Pilih menu <span>↗</span></button>
+        </article>
+        <article class="menu-card reveal" data-category="paket">
+          <div class="menu-card-top"><span class="menu-number">04</span><span class="menu-tag">Paket nasi kuning</span></div>
+          <h3>Paket 4</h3><p>Nasi kuning, bihun/mie, orek tempe, basah/kering, sambal, kerupuk.</p><div class="menu-price">Rp11.000</div>
+          <button class="select-menu click-sound" data-item="Paket 4 - Nasi Kuning">Pilih menu <span>↗</span></button>
+        </article>
+        <article class="menu-card reveal" data-category="paket">
+          <div class="menu-card-top"><span class="menu-number">05</span><span class="menu-tag">Paket nasi kuning</span></div>
+          <h3>Paket 4 + Telur</h3><p>Paket nasi kuning dengan tambahan telur.</p><div class="menu-price">Rp15.000</div>
+          <button class="select-menu click-sound" data-item="Paket 4 + Telur">Pilih menu <span>↗</span></button>
+        </article>
+        <article class="menu-card reveal" data-category="paket">
+          <div class="menu-card-top"><span class="menu-number">06</span><span class="menu-tag">Paket lontong sayur</span></div>
+          <h3>Paket 7</h3><p>Lontong sayur, sambal, dan kerupuk.</p><div class="menu-price">Rp11.000</div>
+          <button class="select-menu click-sound" data-item="Paket 7 - Lontong Sayur">Pilih menu <span>↗</span></button>
+        </article>
+        <article class="menu-card reveal" data-category="tambahan">
+          <div class="menu-card-top"><span class="menu-number">07</span><span class="menu-tag">Menu tambahan</span></div>
+          <h3>Telur Balado</h3><p>Pilihan lauk tambahan untuk melengkapi hidangan.</p><div class="menu-price">Rp7.000</div>
+          <button class="select-menu click-sound" data-item="Telur Balado">Pilih menu <span>↗</span></button>
+        </article>
+        <article class="menu-card reveal" data-category="tambahan">
+          <div class="menu-card-top"><span class="menu-number">08</span><span class="menu-tag">Menu tambahan</span></div>
+          <h3>Jengkol</h3><p>Lauk tambahan khas dengan cita rasa yang kuat.</p><div class="menu-price">Rp5.000</div>
+          <button class="select-menu click-sound" data-item="Jengkol">Pilih menu <span>↗</span></button>
+        </article>
+        <article class="menu-card reveal" data-category="tambahan">
+          <div class="menu-card-top"><span class="menu-number">09</span><span class="menu-tag">Menu tambahan</span></div>
+          <h3>Aneka Gorengan</h3><p>Gorengan untuk teman makan atau camilan.</p><div class="menu-price">Rp2.000</div>
+          <button class="select-menu click-sound" data-item="Aneka Gorengan">Pilih menu <span>↗</span></button>
+        </article>
+      </div>
+      <div class="menu-footnote reveal">Catatan: pilihan dan harga di atas diambil dari gambar daftar menu yang diberikan. Silakan periksa kembali sebelum website dipublikasikan.</div>
+      <div class="menu-image-card reveal">
+        <img src="assets/menu-nasi-uduk-jati.webp" alt="Daftar menu dan harga Nasi Uduk Jati">
+        <div><span>Daftar menu lengkap</span><p>Lihat poster menu untuk pilihan paket dan lauk lainnya.</p></div>
+      </div>
+    </section>
+
+    <section class="order-banner section-pad">
+      <div class="order-inner reveal">
+        <div><span class="section-kicker light">Sudah menentukan pilihan?</span><h2>Yuk, pesan makanan<br><em>favoritmu!</em></h2></div>
+        <a class="btn btn-light click-sound" href="https://gofood.link/a/xRQPGZA" target="_blank" rel="noopener">Buka GoFood <span>↗</span></a>
+      </div>
+      <p class="order-note">Tautan di atas menuju halaman GoFood. Ganti dengan tautan toko Nasi Uduk Jati yang tepat jika sudah tersedia.</p>
+    </section>
+
+    <section class="gallery-section section-pad" id="galeri">
+      <div class="section-heading reveal">
+        <div><div class="section-kicker">Sekilas hidangan dan tempat</div><h2>Galeri <em>kami</em></h2></div>
+        <p>Intip suasana tempat dan pilihan hidangan Nasi Uduk Jati.</p>
+      </div>
+      <div class="gallery-grid">
+        <figure class="reveal">
+          <img src="assets/Angle%201.jfif" alt="Sudut tempat Nasi Uduk Jati 1" loading="lazy">
+          <figcaption>Suasana tempat Nasi Uduk Jati</figcaption>
+        </figure>
+        <figure class="reveal">
+          <img src="assets/Angle%202.jfif" alt="Sudut tempat Nasi Uduk Jati 2" loading="lazy">
+          <figcaption>Area tempat makan</figcaption>
+        </figure>
+        <figure class="reveal">
+          <img src="assets/Angle%203.jfif" alt="Sudut tempat Nasi Uduk Jati 3" loading="lazy">
+          <figcaption>Sudut lainnya</figcaption>
+        </figure>
+        <figure class="reveal">
+          <img src="assets/Dalam%201.jfif" alt="Bagian dalam tempat Nasi Uduk Jati" loading="lazy">
+          <figcaption>Bagian dalam tempat</figcaption>
+        </figure>
+        <figure class="reveal">
+          <img src="assets/Tampilan%20Lauk.jfif" alt="Tampilan lauk Nasi Uduk Jati" loading="lazy">
+          <figcaption>Aneka pilihan lauk</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="video-section section-pad">
+      <div class="section-heading reveal">
+        <div><div class="section-kicker">Kunjungi tempat kami</div><h2>Lihat suasana <em>lokasi</em></h2></div>
+        <p>Video suasana Nasi Uduk Jati.</p>
+      </div>
+      <div class="video-frame reveal">
+        <video controls preload="metadata" playsinline poster="assets/banner-nasi-uduk-jati.webp">
+          <source src="assets/Video%20Lokasi.mp4" type="video/mp4">
+          Browser kamu tidak mendukung pemutaran video.
+        </video>
+        <div class="video-placeholder">
+          <span>▶</span>
+          <b>Video lokasi Nasi Uduk Jati</b>
+          <small>Jika video belum tampil, periksa kembali file Video Lokasi.mp4 di folder assets.</small>
+        </div>
+      </div>
+    </section>
+
+        <section class="location-section section-pad" id="lokasi">
+      <div class="location-copy reveal">
+        <div class="section-kicker">Datang dan nikmati</div>
+        <h2>Temukan <em>lokasi</em> kami</h2>
+        <p>Nasi Uduk Jati Kebagusan</p>
+        <address>Jl. Assakinah I No. 46 C, Kebagusan, Pasar Minggu, Jakarta Selatan, DKI Jakarta 12520.</address>
+        <a class="btn btn-primary click-sound" href="https://www.google.com/maps/search/?api=1&query=Nasi+Uduk+Jati+Kebagusan+Jakarta+Selatan" target="_blank" rel="noopener">Buka Google Maps ↗</a>
+      </div>
+      <div class="map-card reveal">
+        <div class="map-pin">⌖</div><b>Nasi Uduk Jati</b><span>Kebagusan · Jakarta Selatan</span>
+        <a href="https://www.google.com/maps/search/?api=1&query=Nasi+Uduk+Jati+Kebagusan+Jakarta+Selatan" target="_blank" rel="noopener">Lihat petunjuk arah ↗</a>
+      </div>
+    </section>
+
+    <section class="contact-section section-pad" id="kontak">
+      <div class="contact-box reveal">
+        <div><div class="section-kicker light">Ada yang ingin ditanyakan?</div><h2>Hubungi <em>Nasi Uduk Jati</em></h2><p>Untuk informasi menu dan pemesanan, silakan gunakan tautan pemesanan atau tambahkan kontak resmi usaha di sini.</p></div>
+        <div class="contact-actions">
+          <a class="btn btn-light click-sound" href="https://gofood.link/a/xRQPGZA" target="_blank" rel="noopener">Pesan melalui GoFood ↗</a>
+          <a class="btn btn-outline-light click-sound" href="https://wa.me/6281284469694" target="_blank" rel="noopener">WhatsApp: 0812-8446-9694 ↗</a>
+          <a class="btn btn-outline-light click-sound" href="tel:+6281284469694">Telepon: 0812-8446-9694</a>
+        </div>
+      </div>
+      <p class="contact-reminder">Pemesanan tersedia melalui GoFood atau WhatsApp. Pastikan nomor dan tautan pemesanan tetap aktif.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="#beranda"><span class="brand-icon">NJ</span><span>Nasi Uduk <b>Jati</b></span></a>
+    <p>© <span id="year"></span> Nasi Uduk Jati. Dibuat sebagai media informasi dan promosi.</p>
+    <a href="#beranda" class="back-top click-sound">Kembali ke atas ↑</a>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
